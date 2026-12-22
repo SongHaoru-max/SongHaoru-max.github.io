@@ -115,7 +115,7 @@ Xuejiao Liu, Yue Meng, Bin Fu, **Haoru Song**, Bing Gu, Ying Zhang, Haojie Lu. *
   Advised by [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). Advanced to candidacy in March 2026.
 
 - **[Nanjing University](https://www.nju.edu.cn/en/)**, Nanjing, China · September 2019–June 2023<br>
-  B.S. in Chemistry (Chemical Biology), [School of Chemistry and Chemical Engineering](https://chem.nju.edu.cn/)<br>
+  B.S. in [Chemistry (Chemical Biology)](https://chem.nju.edu.cn/c4/6b/c12580a443499/page.htm), [School of Chemistry and Chemical Engineering](https://chem.nju.edu.cn/)
   Selected for the chemistry track of the [Top-Notch Student Training Program](https://chem.nju.edu.cn/bjjhwqjjh/list.htm) (2020–2023). Conducted undergraduate research with [Prof. Danke Xu](https://chem.nju.edu.cn/xdk_en/list.htm).
 
 <h1 id="-honors-and-awards">Honors and awards</h1>
