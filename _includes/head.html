@@ -11,7 +11,20 @@
 </script>
 
 <!-- For all browsers -->
-<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="assets/css/main.css?v={{ site.time | date: '%s' }}">
+
+<!-- Keep the News viewport and its row measurements in sync with the HTML,
+     even if a browser still has the previous theme or the stylesheet fails. -->
+<style>
+  .news-feed ol { position: relative; list-style: none; margin: 0; padding: 0; }
+  @media screen {
+    .news-feed:not(.is-expanded) {
+      max-height: var(--news-height, 14em);
+      max-height: min(var(--news-height, 14em), 55vh);
+      overflow-y: auto;
+    }
+  }
+</style>
 
 <meta http-equiv="cleartype" content="on">
 <head>

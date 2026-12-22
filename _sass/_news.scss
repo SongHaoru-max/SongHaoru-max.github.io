@@ -34,13 +34,6 @@
 }
 
 .news-feed {
-  ol {
-    position: relative;
-    list-style: none;
-    margin: 0;
-    padding: 0;
-  }
-
   li {
     position: relative;
     display: grid;
@@ -100,9 +93,6 @@
 
 @media screen {
   .news-feed:not(.is-expanded) {
-    max-height: var(--news-height, 14em);
-    max-height: unquote("min(var(--news-height, 14em), 55vh)");
-    overflow-y: auto;
     scrollbar-color: #91a8c4 #f0f4f9;
     scrollbar-width: thin;
 
