@@ -123,8 +123,8 @@ Xuejiao Liu, Yue Meng, Bin Fu, **Haoru Song**, Bing Gu, Ying Zhang, Haojie Lu. *
 - **2022** · Award of Excellence, Special Scholarship for Basic Disciplines, Nanjing University
 - **2021 and 2022** · Second-Class People’s Scholarship, Nanjing University
 - **2021** · [iGEM Gold Medal](https://life.nju.edu.cn/74/01/c12937a553985/page.htm), Team Nanjing-China, Nanjing University
-- **January 2021** · Outstanding Student, Nanjing University
-- **December 2020** · First-Class People’s Scholarship, Nanjing University
+- **2021** · Outstanding Student, Nanjing University
+- **2020** · First-Class People’s Scholarship, Nanjing University
 
 <h1 id="-teaching-experiences">Teaching experience</h1>
 
