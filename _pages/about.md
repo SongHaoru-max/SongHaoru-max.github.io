@@ -8,7 +8,7 @@ redirect_from:
   - /about.html
 ---
 
-<span class="anchor" id="about-me"></span>
+<h1 id="about-me">About me</h1>
 
 I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at [Fudan University](https://www.fudan.edu.cn/en/) in Shanghai, where I work with [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). I use thermal proteome profiling (TPP) to study how molecular interactions affect protein stability. I also develop software to analyze quantitative proteomics data.
 
@@ -121,22 +121,44 @@ Xuejiao Liu, Yue Meng, Bin Fu, **Haoru Song**, Bing Gu<sup>&#42;</sup>, Ying Zha
 <span class="anchor" id="experience"></span>
 
 <h1 id="-educations">Education</h1>
-
-- **[Fudan University](https://www.fudan.edu.cn/en/)**, Shanghai, China · September 2023–present<br>
-  Ph.D. program in Analytical Chemistry, [Department of Chemistry](https://chemistry.fudan.edu.cn/)<br>
-  Advised by [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). Advanced to candidacy in March 2026.
-
-- **[Nanjing University](https://www.nju.edu.cn/en/)**, Nanjing, China · September 2019–June 2023<br>
-  B.S. in [Chemistry (Chemical Biology)](https://chem.nju.edu.cn/c4/6b/c12580a443499/page.htm), [School of Chemistry and Chemical Engineering](https://chem.nju.edu.cn/)
-  Selected for the chemistry track of the [Top-Notch Student Training Program](https://chem.nju.edu.cn/bjjhwqjjh/list.htm) (2020–2023). Conducted undergraduate research with [Prof. Danke Xu](https://chem.nju.edu.cn/xdk_en/list.htm).
+<ul class="schools">
+  <li>
+    <div class="institution">
+      <a href="https://www.fudan.edu.cn/en/">Fudan University</a>
+      <span>Shanghai, China</span>
+      <span class="period">September 2023–present</span>
+    </div>
+    <div>Ph.D. program in Analytical Chemistry, <a href="https://chemistry.fudan.edu.cn/">Department of Chemistry</a></div>
+    <div class="school-detail">Advised by <a href="https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm">Prof. Haojie Lu</a>. Advanced to candidacy in March 2026.</div>
+  </li>
+  <li>
+    <div class="institution">
+      <a href="https://www.nju.edu.cn/en/">Nanjing University</a>
+      <span>Nanjing, China</span>
+      <span class="period">September 2019–June 2023</span>
+    </div>
+    <div>B.S. in <a href="https://chem.nju.edu.cn/c4/6b/c12580a443499/page.htm">Chemistry (Chemical Biology)</a>, <a href="https://chem.nju.edu.cn/">School of Chemistry and Chemical Engineering</a></div>
+    <div class="school-detail">Selected for the chemistry track of the <a href="https://chem.nju.edu.cn/bjjhwqjjh/list.htm">Top-Notch Student Training Program</a> (2020–2023).<br>Conducted undergraduate research with <a href="https://chem.nju.edu.cn/xdk_en/list.htm">Prof. Danke Xu</a>.</div>
+  </li>
+  <li>
+    <div class="institution">
+      <a href="https://www.nwnusch.cn/">The High School Attached to Northwest Normal University</a>
+      <span>Lanzhou, China</span>
+      <span class="period">August 2016–June 2019</span>
+    </div>
+    <div>Changxu Engineering Program <span class="program-name" lang="zh-CN">（昌绪工程实验班）</span></div>
+  </li>
+</ul>
 
 <h1 id="-honors-and-awards">Honors and awards</h1>
-
-- **2022** · Award of Excellence, Special Scholarship for Basic Disciplines, Nanjing University
-- **2021 and 2022** · Second-Class People’s Scholarship, Nanjing University
-- **2021** · [iGEM Gold Medal](https://life.nju.edu.cn/74/01/c12937a553985/page.htm), Team Nanjing-China, Nanjing University
-- **2021** · Outstanding Student, Nanjing University
-- **2020** · First-Class People’s Scholarship, Nanjing University
+<ul class="awards">
+  <li><strong>2022</strong><span>Award of Excellence, Special Scholarship for Basic Disciplines, Nanjing University</span></li>
+  <li><strong>2021 and 2022</strong><span>Second-Class People’s Scholarship, Nanjing University</span></li>
+  <li><strong>2021</strong><span><a href="https://life.nju.edu.cn/74/01/c12937a553985/page.htm">iGEM Gold Medal</a>, Team Nanjing-China, Nanjing University</span></li>
+  <li><strong>2021</strong><span>Outstanding Student, Nanjing University</span></li>
+  <li><strong>2020</strong><span>First-Class People’s Scholarship, Nanjing University</span></li>
+  <li><strong>2018</strong><span><span class="prize">First Prize in Gansu Province</span><span class="award-divider"> · </span>National High School Mathematics League (China)</span></li>
+</ul>
 
 <h1 id="-teaching-experiences">Teaching experience</h1>
 
@@ -149,3 +171,9 @@ Analytical Chemistry A II (CHEM130002) and its honors version (CHEM130002h)
 
 - **November 16–19, 2026** · [SMART Symposium on Decoding the Glycome: Illuminating Biology’s Last Uncharted Frontier](https://smart.org.cn/en/all-news/1493.html), Dongguan, China. *Student attendee*.
 - **March 30–31, 2024** · [Second Conference on Multi-Omics Research and Clinical Applications](https://www.ebiotrade.com/newsf/2024-1/2024112105922758.htm), Shanghai, China. *Student attendee*.
+
+<nav class="personal-links" aria-label="More from Haoru">
+  {% for link in site.data.navigation.personal %}
+    <a href="{{ link.url | relative_url }}" target="_self">{{ link.title }}</a>
+  {% endfor %}
+</nav>

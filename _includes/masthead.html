@@ -1,15 +1,20 @@
 <div class="masthead">
   <div class="masthead__inner-wrap">
     <div class="masthead__menu">
-      <nav id="site-nav" class="greedy-nav">
-        <button type="button" aria-label="More sections"><div class="navicon"></div></button>
+      <nav id="site-nav" class="greedy-nav" aria-label="Academic sections">
+        <button type="button" aria-label="More sections" aria-controls="more-links" aria-expanded="false"><div class="navicon"></div></button>
         <ul class="visible-links">
-          <li class="masthead__menu-item masthead__menu-item--lg"><a href="#about-me" target="_self">About</a></li>
+          <li class="masthead__menu-item masthead__menu-item--lg"><a href="{{ '/' | relative_url }}#about-me" target="_self">About me</a></li>
           {% for link in site.data.navigation.main %}
-            <li class="masthead__menu-item"><a href="{{ domain }}{{ link.url }}" target="_self">{{ link.title }}</a></li>
+            <li class="masthead__menu-item"><a href="{{ link.url | relative_url }}" target="_self">{{ link.title }}</a></li>
           {% endfor %}
         </ul>
-        <ul class="hidden-links hidden"></ul>
+        <ul id="more-links" class="hidden-links hidden"></ul>
+      </nav>
+      <nav class="personal-links" aria-label="Personal pages">
+        {% for link in site.data.navigation.personal %}
+          <a href="{{ link.url | relative_url }}" target="_self"{% if page.url == link.url %} aria-current="page"{% endif %}>{{ link.title }}</a>
+        {% endfor %}
       </nav>
     </div>
   </div>

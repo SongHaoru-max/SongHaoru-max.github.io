@@ -1,0 +1,35 @@
+---
+permalink: /life/
+title: Life
+excerpt: Photos and moments from Haoru Song.
+---
+<div class="journal">
+  <div class="journal-heading">
+    <h1>Life</h1>
+    {% if site.data.life.size > 0 %}
+      {% include view-switch.html first="Gallery" second="Timeline" first_icon="th" second_icon="stream" %}
+    {% endif %}
+  </div>
+  {% if site.data.life.size > 0 %}
+    {% assign photos = site.data.life | sort: 'date' | reverse %}
+    <div class="photo-list">
+      {% for photo in photos %}
+        <figure>
+          {% assign image_url = photo.image | relative_url | escape %}
+          <a href="{{ image_url }}" aria-label="{{ photo.alt | default: photo.caption | escape }}">
+            <img src="{{ image_url }}" alt="{{ photo.alt | default: photo.caption | escape }}" loading="lazy">
+          </a>
+          <figcaption>
+            <span>{{ photo.caption | escape }}</span>
+            <time datetime="{{ photo.date | date: '%Y-%m' }}">{{ photo.date | date: "%b %Y" }}</time>
+          </figcaption>
+        </figure>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="journal-empty">
+      <i class="fas fa-image" aria-hidden="true"></i>
+      <p>No photos yet.</p>
+    </div>
+  {% endif %}
+</div>

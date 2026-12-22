@@ -1,0 +1,10 @@
+<div class="view-switch" role="group" aria-label="{{ page.title | escape }} layout">
+  <label>
+    <input type="radio" name="layout" value="primary" checked>
+    <span><i class="fas fa-{{ include.first_icon }}" aria-hidden="true"></i> {{ include.first }}</span>
+  </label>
+  <label>
+    <input type="radio" name="layout" value="alternate">
+    <span><i class="fas fa-{{ include.second_icon }}" aria-hidden="true"></i> {{ include.second }}</span>
+  </label>
+</div>
