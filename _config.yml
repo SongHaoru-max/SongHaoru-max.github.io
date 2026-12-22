@@ -23,12 +23,12 @@ baidu_site_verification  :  # get baidu_site_verification from https://ziyuan.ba
 author:
   name             : "Haoru Song<br>(宋昊儒)"
   avatar           : "images/profile.png"
-  bio              : "3rd-year Ph.D. candidate at Fudan University<br>Research interest: Chemical Proteomics & Bioinformatics"
+  bio              : "Ph.D. candidate in analytical chemistry<br>Fudan University"
   location         : "Shanghai, China"
   employer         :
   pubmed           : 
-  googlescholar    :  #"https://scholar.google.com/citations?user=YOUR_GOOGLE_SCHOLAR_ID"
-  email            : "songhaoru233@gmail.com"
+  googlescholar    : "https://scholar.google.com/citations?user=IVVMDQcAAAAJ&hl=zh-CN"
+  email            : "hrsong23@m.fudan.edu.cn"
   researchgate     :  # e.g., "https://www.researchgate.net/profile/yourprofile"
   uri              :
   bitbucket        :

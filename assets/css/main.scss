@@ -87,7 +87,12 @@
 
 }
 
-$scroll_offset : 2em;
+// Leave room for the sticky navigation on direct links and smooth scrolls.
+.page__content h2[id] {
+    scroll-margin-top: 4.5rem;
+}
+
+$scroll_offset : 3.25em;
 h1:before, .anchor:before { 
     content: ''; 
     display: block; 
