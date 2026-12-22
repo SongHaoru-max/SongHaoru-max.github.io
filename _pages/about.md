@@ -10,9 +10,14 @@ redirect_from:
 
 <span class="anchor" id="about-me"></span>
 
-I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at [Fudan University](https://chemistry.fudan.edu.cn/) in Shanghai, where I work with [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). I use thermal proteome profiling (TPP) to study how molecular interactions affect protein stability. I also develop software to analyze quantitative proteomics data.
+I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at [Fudan University](https://www.fudan.edu.cn/en/) in Shanghai, where I work with [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). I use thermal proteome profiling (TPP) to study how molecular interactions affect protein stability. I also develop software to analyze quantitative proteomics data.
 
 [hrsong23@m.fudan.edu.cn](mailto:hrsong23@m.fudan.edu.cn) · [songhaoru233@gmail.com](mailto:songhaoru233@gmail.com)
+
+<h1 id="-news">News</h1>
+
+- **September 2026** · Our BrIS paper was accepted by *Angewandte Chemie International Edition*.
+- **December 2025** · Our LiFT paper was accepted by the *Journal of the American Chemical Society*.
 
 <h1 id="research">Research interests</h1>
 
@@ -101,36 +106,34 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
 [GlycoPro: A High-Throughput Sample-Processing Platform for Multi-Glycosylation-Omics Analysis](https://doi.org/10.1016/j.eng.2025.01.011)<br>
 Xuejiao Liu, Yue Meng, Bin Fu, **Haoru Song**, Bing Gu, Ying Zhang, Haojie Lu. *Engineering* **2026**, 57, 43–57.
 
+<span class="anchor" id="experience"></span>
+
+<h1 id="-educations">Education</h1>
+
+- **[Fudan University](https://www.fudan.edu.cn/en/)**, Shanghai, China · September 2023–present<br>
+  Ph.D. program in Analytical Chemistry, [Department of Chemistry](https://chemistry.fudan.edu.cn/)<br>
+  Advised by [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). Advanced to candidacy in March 2026.
+
+- **[Nanjing University](https://www.nju.edu.cn/en/)**, Nanjing, China · September 2019–June 2023<br>
+  B.S. in [Chemistry (Chemical Biology)](https://chem.nju.edu.cn/c4/6b/c12580a443499/page.htm), [School of Chemistry and Chemical Engineering](https://chem.nju.edu.cn/)
+  Selected for the chemistry track of the [Top-Notch Student Training Program](https://chem.nju.edu.cn/bjjhwqjjh/list.htm) (2020–2023). Conducted undergraduate research with [Prof. Danke Xu](https://chem.nju.edu.cn/xdk_en/list.htm).
+
 <h1 id="-honors-and-awards">Honors and awards</h1>
 
-- **2022** · Special Scholarship for Basic Disciplines, Award of Excellence, Nanjing University
-- **2021 and 2022** · People’s Scholarship, Second Prize, Nanjing University
+- **2022** · Award of Excellence, Special Scholarship for Basic Disciplines, Nanjing University
+- **2021 and 2022** · Second-Class People’s Scholarship, Nanjing University
 - **2021** · [iGEM Gold Medal](https://life.nju.edu.cn/74/01/c12937a553985/page.htm), Team Nanjing-China, Nanjing University
-- **2020** · People’s Scholarship, First Prize, Nanjing University
-- **2019–2020** · Outstanding Student, Nanjing University
+- **January 2021** · Outstanding Student, Nanjing University
+- **December 2020** · First-Class People’s Scholarship, Nanjing University
 
-<h1 id="experience">Experience</h1>
+<h1 id="-teaching-experiences">Teaching experience</h1>
 
-<h2 id="-educations">Education</h2>
-
-- **Fudan University**, Shanghai, China (September 2023–present)<br>
-  Ph.D. candidate in Analytical Chemistry, Department of Chemistry. I passed my qualifying examination in March 2026.
-- **[Nanjing University](https://chem.nju.edu.cn/)**, Nanjing, China (September 2019–June 2023)<br>
-  B.S. in Chemistry (Chemical Biology), School of Chemistry and Chemical Engineering. I worked with [Prof. Danke Xu](https://hysz.nju.edu.cn/xudanke/main.psp). I was selected for the chemistry track of the Top-Notch Student Training Program in Basic Disciplines in 2020 and continued through graduation in 2023.
-
-<h2 id="-academic-conferencespresentations">Conferences attended</h2>
-
-- **November 16–19, 2026** · [SMART Symposium on Decoding the Glycome: Illuminating Biology’s Last Uncharted Frontier](https://smart.org.cn/en/all-news/1493.html), Dongguan, China. *Attendee*.
-- **March 2024** · The Second Multi-Omics Research and Clinical Application Seminar, Shanghai, China. *Student attendee*.
-
-<h2 id="-teaching-experiences">Teaching</h2>
-
-**Teaching assistant**, Department of Chemistry, Fudan University (February–July 2024)<br>
-Analytical Chemistry A II and Analytical Chemistry A II (H)
+**Teaching Assistant**, Department of Chemistry, Fudan University · February–July 2024<br>
+Analytical Chemistry A II (CHEM130002) and its honors version (CHEM130002h)
 
 [Lecture slides](https://drive.google.com/drive/folders/1zz2GFpPAo9aD8nOke5ZaqWHQkV49Q1C6?usp=drive_link) · [Reference answers to exercises](https://drive.google.com/drive/folders/1U99pqaiM6AK3-165ND4NXCIjM0KTUfDX?usp=drive_link)
 
-<h2 id="-news">News</h2>
+<h1 id="-academic-conferencespresentations">Conferences</h1>
 
-- **September 2026** · Our BrIS paper was accepted by *Angewandte Chemie International Edition*.
-- **December 2025** · Our LiFT paper was accepted by the *Journal of the American Chemical Society*.
+- **November 16–19, 2026** · [SMART Symposium on Decoding the Glycome: Illuminating Biology’s Last Uncharted Frontier](https://smart.org.cn/en/all-news/1493.html), Dongguan, China. *Student attendee*.
+- **March 30–31, 2024** · [Second Conference on Multi-Omics Research and Clinical Applications](https://www.ebiotrade.com/newsf/2024-1/2024112105922758.htm), Shanghai, China. *Student attendee*.
