@@ -14,10 +14,20 @@ I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at [
 
 [hrsong23@m.fudan.edu.cn](mailto:hrsong23@m.fudan.edu.cn) · [songhaoru233@gmail.com](mailto:songhaoru233@gmail.com)
 
-<h1 id="-news">News</h1>
-
-- **September 2026** · Our BrIS paper was accepted by *Angewandte Chemie International Edition*.
-- **December 2025** · Our LiFT paper was accepted by the *Journal of the American Chemical Society*.
+<div class="news-heading">
+  <h1 id="-news">News</h1>
+  <button type="button" id="news-toggle" aria-controls="news-feed" aria-expanded="false" hidden>Show all {{ site.data.news | size }}</button>
+</div>
+<div id="news-feed" class="news-feed" role="region" aria-labelledby="-news" tabindex="0">
+  <ol>
+    {% for item in site.data.news -%}
+    <li>
+      <time datetime="{{ item.date }}">{{ item.date | append: "-01" | date: "%b %Y" }}</time>
+      <span>{{ item.text | markdownify | remove: '<p>' | remove: '</p>' | strip }}{% if item.emoji %}&nbsp;<span aria-hidden="true">{{ item.emoji }}</span>{% endif %}</span>
+    </li>
+    {%- endfor %}
+  </ol>
+</div>
 
 <h1 id="research">Research interests</h1>
 
@@ -35,6 +45,8 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
 
 <h1 id="-publications--manuscripts">Publications</h1>
 
+<p class="author-key"><sup>&#42;</sup> Corresponding author</p>
+
 ## Highlights
 
 <div class="paper-box">
@@ -46,7 +58,7 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
   </div>
   <div class="paper-box-text">
     <p><strong><a href="https://doi.org/10.1002/anie.1708018">BrIS: Visualizing Internal Standards at the MS1 Level via Bromine Fingerprint for Sensitive and Robust Proteomics Quality Control</a></strong></p>
-    <p>Chenxin Li, Guoli Wang, Jiawei Fan, Bin Fu, <strong>Haoru Song</strong>, Chong Li, Jiale Li, Ying Zhang, Haojie Lu.<br>
+    <p>Chenxin Li, Guoli Wang, Jiawei Fan, Bin Fu, <strong>Haoru Song</strong>, Chong Li, Jiale Li, Ying Zhang<sup>&#42;</sup>, Haojie Lu<sup>&#42;</sup>.<br>
     <em>Angew. Chem. Int. Ed.</em> <strong>2026</strong>, 65 (44), e1708018.</p>
     <p><strong>My contribution</strong><br>
     Contributed to cell processing and culture, manuscript revision, and chemical structure drawing.</p>
@@ -62,7 +74,7 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
   </div>
   <div class="paper-box-text">
     <p><strong><a href="https://doi.org/10.1021/jacs.5c14196">Living Cell Surfacome Lysine Footprinting (LiFT) Captures Virus-Induced Conformational Dynamics and Uncovers Influenza A Virus Host Factors</a></strong></p>
-    <p>Shiyun Ma, Yuying Liang, <strong>Haoru Song</strong>, Ting Wang, Yuxiao Zhang, Lei Zhang, Jian Chen, Haojie Lu, Ying Zhang.<br>
+    <p>Shiyun Ma, Yuying Liang, <strong>Haoru Song</strong>, Ting Wang, Yuxiao Zhang, Lei Zhang, Jian Chen<sup>&#42;</sup>, Haojie Lu<sup>&#42;</sup>, Ying Zhang<sup>&#42;</sup>.<br>
     <em>J. Am. Chem. Soc.</em> <strong>2026</strong>, 148 (2), 2260–2272.</p>
     <p><strong>My contribution</strong><br>
     I modeled protein complexes, assessed structural quality, performed protein–protein docking and helped write the Methods section.</p>
@@ -78,7 +90,7 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
   </div>
   <div class="paper-box-text">
     <p><strong><a href="https://doi.org/10.1021/jacs.5c12360">Ultrafast Tyrosinase-Mediated Biotinylation of Living Cell Surface Analysis Reveals Novel Cell Surface Proteins Responsible for Influenza A Virus Entry</a></strong></p>
-    <p>Yuying Liang, Jian Chen, Shiyun Ma, <strong>Haoru Song</strong>, Daobin Feng, Guo-Quan Yan, Ying Zhang, Haojie Lu.<br>
+    <p>Yuying Liang, Jian Chen<sup>&#42;</sup>, Shiyun Ma, <strong>Haoru Song</strong>, Daobin Feng, Guo-Quan Yan, Ying Zhang<sup>&#42;</sup>, Haojie Lu<sup>&#42;</sup>.<br>
     <em>J. Am. Chem. Soc.</em> <strong>2025</strong>, 147 (35), 32263–32272.</p>
     <p><strong>My contribution</strong><br>
     I modeled membrane protein complexes, assessed their structures and performed protein–protein docking. I prepared the systems with CHARMM-GUI, ran molecular dynamics simulations in GROMACS, analyzed trajectories and calculated free energies. I also helped write the Methods section.</p>
@@ -94,7 +106,7 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
   </div>
   <div class="paper-box-text">
     <p><strong><a href="https://doi.org/10.1021/jacs.5c08065">A Chemoproteomic Approach for System-Wide and Site-Specific Uncovering of Functional Protein N-Glycosylation</a></strong></p>
-    <p>Guoli Wang, Shiyun Ma, <strong>Haoru Song</strong>, Yuying Liang, Xinze Li, Lei Zhang, Haojie Lu, Ying Zhang.<br>
+    <p>Guoli Wang, Shiyun Ma, <strong>Haoru Song</strong>, Yuying Liang, Xinze Li, Lei Zhang, Haojie Lu<sup>&#42;</sup>, Ying Zhang<sup>&#42;</sup>.<br>
     <em>J. Am. Chem. Soc.</em> <strong>2025</strong>, 147 (27), 24127–24139.</p>
     <p><strong>My contribution</strong><br>
     During revision, I benchmarked Refined-TPP on publicly available datasets and helped refine the analysis.</p>
@@ -104,7 +116,7 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
 ## Others
 
 [GlycoPro: A High-Throughput Sample-Processing Platform for Multi-Glycosylation-Omics Analysis](https://doi.org/10.1016/j.eng.2025.01.011)<br>
-Xuejiao Liu, Yue Meng, Bin Fu, **Haoru Song**, Bing Gu, Ying Zhang, Haojie Lu. *Engineering* **2026**, 57, 43–57.
+Xuejiao Liu, Yue Meng, Bin Fu, **Haoru Song**, Bing Gu<sup>&#42;</sup>, Ying Zhang<sup>&#42;</sup>, Haojie Lu<sup>&#42;</sup>. *Engineering* **2026**, 57, 43–57.
 
 <span class="anchor" id="experience"></span>
 

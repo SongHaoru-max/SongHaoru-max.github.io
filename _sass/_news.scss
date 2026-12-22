@@ -1,0 +1,121 @@
+.news-heading {
+  position: relative;
+
+  button {
+    position: absolute;
+    right: 0;
+    bottom: .35em;
+    padding: .5em .4em .5em .8em;
+    border: 0;
+    background: none;
+    font: inherit;
+    font-size: .9em;
+    color: $link-color;
+    cursor: pointer;
+
+    &:hover { text-decoration: underline; }
+
+    &::after {
+      display: inline-block;
+      content: "";
+      margin: 0 0 .18em .65em;
+      width: .48em;
+      height: .48em;
+      border: solid currentColor;
+      border-width: 0 1.5px 1.5px 0;
+      transform: rotate(45deg);
+    }
+
+    &[aria-expanded="true"]::after {
+      margin-bottom: -.08em;
+      transform: rotate(225deg);
+    }
+  }
+}
+
+.news-feed {
+  ol {
+    position: relative;
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  li {
+    position: relative;
+    display: grid;
+    grid-template-columns: 6em 1fr;
+    padding: .55em .75em .55em 1.7em;
+    margin: 0;
+    overflow-wrap: anywhere;
+    break-inside: avoid;
+
+    &::before, &::after {
+      position: absolute;
+      content: "";
+      left: .55em;
+    }
+
+    // Connect the dots between the first and last dates.
+    &::before {
+      top: 0;
+      bottom: 0;
+      border-left: 1px solid #c8d7e9;
+    }
+
+    &:first-child::before { top: 1.3em; }
+    &:last-child::before { bottom: auto; height: 1.3em; }
+
+    &::after {
+      top: 1.3em;
+      transform: translate(-45%, -50%);
+      width: .58em;
+      height: .58em;
+      background: $background-color;
+      border: 2px solid #7996bc;
+      border-radius: 50%;
+    }
+
+    &:first-child::after {
+      background: $link-color;
+      border-color: $link-color;
+      box-shadow: 0 0 0 .22em #e4edfa;
+    }
+  }
+
+  time {
+    font-size: .92em;
+    line-height: 1.63;
+    font-weight: bold;
+    color: $link-color;
+    font-variant-numeric: tabular-nums;
+  }
+
+  &:focus-visible { outline: 2px solid $link-color; outline-offset: 2px; }
+
+  @media (max-width: 37em) {
+    li { grid-template-columns: 1fr; row-gap: .15em; padding-left: 1.55em; }
+  }
+}
+
+@media screen {
+  .news-feed:not(.is-expanded) {
+    max-height: var(--news-height, 14em);
+    max-height: unquote("min(var(--news-height, 14em), 55vh)");
+    overflow-y: auto;
+    scrollbar-color: #91a8c4 #f0f4f9;
+    scrollbar-width: thin;
+
+    &.can-drag ol { cursor: grab; }
+    &.is-dragging ol, &.is-dragging a { cursor: grabbing; }
+  }
+}
+
+@media print {
+  .news-heading button { display: none; }
+}
+
+.page__content .author-key {
+  font-size: .9em;
+  color: $dark-gray;
+}
