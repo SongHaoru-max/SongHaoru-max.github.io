@@ -1,4 +1,7 @@
 main:
+  - title: "News"
+    url: "/#-news"
+
   - title: "Research"
     url: "/#research"
 
@@ -8,8 +11,14 @@ main:
   - title: "Publications"
     url: "/#-publications--manuscripts"
 
+  - title: "Education"
+    url: "/#-educations"
+
   - title: "Honors"
     url: "/#-honors-and-awards"
 
-  - title: "Experience"
-    url: "/#experience"
+  - title: "Teaching"
+    url: "/#-teaching-experiences"
+
+  - title: "Conferences"
+    url: "/#-academic-conferencespresentations"
