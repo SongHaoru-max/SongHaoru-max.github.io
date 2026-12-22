@@ -1,0 +1,140 @@
+// Keep the personal pages visible while the theme collapses academic links.
+.masthead__menu {
+  display: flex;
+  align-items: center;
+  padding: 0 .5rem;
+
+  .greedy-nav {
+    flex: 1;
+    min-width: 9rem;
+
+    .hidden-links {
+      max-height: 75vh;
+      overflow-y: auto;
+    }
+
+    button:focus-visible { outline: 2px solid $link-color; }
+    a { color: #445669; }
+  }
+
+  .personal-links {
+    border-left: 1px solid $border-color;
+    padding-left: 1.35rem;
+  }
+
+  @media (max-width: 45em) {
+    .masthead__menu-item--lg { padding-right: 0; }
+    .personal-links { gap: .95rem; padding-left: .95rem; }
+    .greedy-nav .hidden-links a { padding: .6rem .85rem; }
+  }
+}
+
+.personal-links {
+  display: flex;
+  gap: 1.65rem;
+  font-weight: 600;
+
+  a { color: #445669; }
+  a:hover, a[aria-current] {
+    color: $link-color;
+    text-decoration: underline;
+    text-underline-offset: .4em;
+  }
+}
+
+.page__content {
+  h1 { color: #24374b; }
+  > h1:first-child { margin-top: 0; }
+
+  .personal-links {
+    border-top: 1px solid $border-color;
+    margin: 2rem 0;
+    padding-top: 1rem;
+  }
+}
+
+.author__urls li.author-quote {
+  white-space: normal;
+  margin-bottom: 1.3em;
+  font: italic 1.06rem/1.45 Georgia, serif;
+  color: #53677b;
+}
+
+.schools, .awards {
+  list-style: none;
+  padding: 0;
+  overflow-wrap: anywhere;
+}
+
+.schools {
+  li {
+    position: relative;
+    padding: 0 0 1.2rem 1.45rem;
+    margin: 0;
+  }
+
+  li:not(:last-child):before {
+    content: "";
+    position: absolute;
+    left: 5px;
+    top: .8em;
+    height: 100%;
+    border-left: 1px solid #c8d6e5;
+  }
+
+  li:after {
+    position: absolute;
+    content: "";
+    top: .44em;
+    left: 0;
+    width: 11px;
+    height: 11px;
+    border: 2px solid #7e99b5;
+    background: white;
+    border-radius: 50%;
+  }
+
+  li:first-child:after { background: $link-color; border-color: $link-color; }
+  li:last-child { padding-bottom: 0; }
+  .school-detail, .program-name { color: #52606f; }
+}
+
+.institution {
+  display: flex;
+  align-items: baseline;
+  flex-wrap: wrap;
+  column-gap: .8rem;
+  margin-bottom: .1em;
+
+  a {
+    font-size: 1.08em;
+    font-weight: bold;
+    text-decoration: none;
+  }
+
+  span { color: #53677b; font-size: .95em; }
+  .period { margin-left: auto; }
+
+  @media (max-width: 60em) {
+    a { flex-basis: 100%; }
+    .period { margin-left: 0; }
+  }
+}
+
+.awards {
+  li {
+    display: grid;
+    grid-template-columns: 8.5em 1fr;
+    padding: .38em 0;
+    margin: 0;
+  }
+
+  strong { color: #3e5369; }
+  .prize { font-weight: 600; }
+}
+
+@media (max-width: 45em) {
+  .awards li { grid-template-columns: 1fr; padding: .5em 0; }
+  .awards .prize, .program-name { display: block; }
+  .award-divider { display: none; }
+}

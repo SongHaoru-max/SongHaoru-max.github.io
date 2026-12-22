@@ -1,0 +1,31 @@
+---
+permalink: /blog/
+title: Blog
+excerpt: Posts by Haoru Song.
+---
+<div class="journal">
+  <div class="journal-heading">
+    <h1>Blog</h1>
+    {% if site.posts.size > 0 %}
+      {% include view-switch.html first="List" second="Grid" first_icon="list" second_icon="th" %}
+    {% endif %}
+  </div>
+  {% if site.posts.size > 0 %}
+    <div class="post-list">
+      {% for post in site.posts %}
+        <article>
+          <time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: "%b %Y" }}</time>
+          <div>
+            <h2><a href="{{ post.url | relative_url }}" target="_self">{{ post.title | escape }}</a></h2>
+            <p>{{ post.description | default: post.excerpt | strip_html | strip | normalize_whitespace | truncate: 180 | escape_once }}</p>
+          </div>
+        </article>
+      {% endfor %}
+    </div>
+  {% else %}
+    <div class="journal-empty">
+      <i class="fas fa-file-alt" aria-hidden="true"></i>
+      <p>No posts yet.</p>
+    </div>
+  {% endif %}
+</div>

@@ -22,3 +22,10 @@ main:
 
   - title: "Conferences"
     url: "/#-academic-conferencespresentations"
+
+personal:
+  - title: "Blog"
+    url: "/blog/"
+
+  - title: "Life"
+    url: "/life/"

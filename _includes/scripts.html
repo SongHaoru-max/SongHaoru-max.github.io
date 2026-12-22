@@ -1,10 +1,28 @@
-<script src="assets/js/main.min.js"></script>
-<script src="assets/js/news.js?v={{ site.time | date: '%s' }}"></script>
+<script src="{{ '/assets/js/main.min.js' | relative_url }}"></script>
+<script src="{{ '/assets/js/news.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
 <script>
-  // The navigation plugin moves links into the overflow menu as the page narrows.
-  $('#site-nav').on('click', 'a', function () {
-    $('#site-nav .hidden-links').addClass('hidden');
-    $('#site-nav button').removeClass('close');
+  // The theme moves academic links between the main row and the overflow menu.
+  const menuButton = document.querySelector('#site-nav button');
+  const moreLinks = document.getElementById('more-links');
+  function closeMenu() {
+    moreLinks.classList.add('hidden');
+    menuButton.classList.remove('close');
+    menuButton.setAttribute('aria-expanded', 'false');
+  }
+  menuButton.addEventListener('click', () => {
+    menuButton.setAttribute('aria-expanded', String(!moreLinks.classList.contains('hidden')));
+  });
+  document.addEventListener('click', event => {
+    if (!menuButton.contains(event.target)) closeMenu();
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && !moreLinks.classList.contains('hidden')) {
+      closeMenu();
+      menuButton.focus();
+    }
+  });
+  window.addEventListener('resize', () => {
+    if (menuButton.classList.contains('hidden')) closeMenu();
   });
 </script>
 
