@@ -1,4 +1,11 @@
 <script src="assets/js/main.min.js"></script>
+<script>
+  // The navigation plugin moves links into the overflow menu as the page narrows.
+  $('#site-nav').on('click', 'a', function () {
+    $('#site-nav .hidden-links').addClass('hidden');
+    $('#site-nav button').removeClass('close');
+  });
+</script>
 
 {% include analytics.html %}
 {% include fetch_google_scholar_stats.html %}
