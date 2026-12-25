@@ -1,4 +1,8 @@
 # Newest first. Use YYYY-MM, one line of Markdown and an optional emoji.
+- date: "2026-12"
+  text: "I released [Chat-RefinedTPP v1.0.0](https://github.com/SongHaoru-max/Chat-RefinedTPP/releases/tag/v1.0.0) on Christmas Day. [Behind the release](/blog/2026/12/25/chat-refinedtpp-at-christmas/)"
+  emoji: "🎄"
+
 - date: "2026-11"
   text: "I attended the [SMART Symposium on Decoding the Glycome](https://smart.org.cn/en/all-news/1493.html) in Dongguan."
 

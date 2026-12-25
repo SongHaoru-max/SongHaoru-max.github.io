@@ -39,9 +39,9 @@ I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at [
 
 <h1 id="software">Software</h1>
 
-I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat-refinedtpp.com/)**, a local workspace for analyzing TMT-based Refined-TPP data. Researchers can identify proteins that show thermal shifts after treatment and compare N-glycosite groups with their matched proteins. Quality control and statistical analysis run locally. An optional AI assistant helps users check sample assignments and interpret results.
+I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat-refinedtpp.com/)**, a local workspace for TMT-based Refined-TPP data. P2 compares protein thermal shifts between treatments and a vehicle control. G2 compares N-glycosite groups with their matched proteins. You can explore a candidate site in a PDB structure or an AlphaFold model, search PubMed by protein or residue, and assemble a report with optional AI assistance.
 
-[Watch the 89-second demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4) · [Documentation](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [GitHub](https://github.com/SongHaoru-max/Chat-RefinedTPP)
+**[Download v1.0.0](https://github.com/SongHaoru-max/Chat-RefinedTPP/releases/tag/v1.0.0)** · [Launch film](https://chat-refinedtpp.com/#film) · [Original demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4) · [Documentation](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [GitHub](https://github.com/SongHaoru-max/Chat-RefinedTPP)
 
 <h1 id="-publications--manuscripts">Publications</h1>
 
