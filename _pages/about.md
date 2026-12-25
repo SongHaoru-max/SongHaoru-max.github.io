@@ -43,6 +43,8 @@ I’m the principal developer and maintainer of **[Chat-RefinedTPP](https://chat
 
 **[Download v1.0.0](https://github.com/SongHaoru-max/Chat-RefinedTPP/releases/tag/v1.0.0)** · [Launch film](https://chat-refinedtpp.com/#film) · [Original demo](https://chat-refinedtpp.com/assets/videos/Chat-RefinedTPP-Demo-89s.mp4) · [Documentation](https://github.com/SongHaoru-max/Chat-RefinedTPP/blob/main/docs/README.md) · [GitHub](https://github.com/SongHaoru-max/Chat-RefinedTPP)
 
+**Software citation** · Song, H. (2026). *Chat-RefinedTPP* (Version 1.0.0) [Computer software]. Zenodo. [10.5281/zenodo.25618161](https://doi.org/10.5281/zenodo.25618161)
+
 <h1 id="-publications--manuscripts">Publications</h1>
 
 <p class="author-key"><sup>&#42;</sup> Corresponding author</p>
