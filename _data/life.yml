@@ -2,3 +2,9 @@
   image: /images/life/chat-refinedtpp-christmas-2026.webp
   caption: "Merry Christmas from Shanghai! A snow globe for the launch of Chat-RefinedTPP v1.0.0. Illustrated with ChatGPT."
   alt: "A protein ribbon and a golden glycan inside a snow globe wearing a Santa hat, with the Shanghai skyline behind it."
+
+# Use the symposium's opening date for sorting. The exact photo date is unknown.
+- date: "2026-11-16"
+  image: /images/life/smart-decoding-the-glycome-dongguan-2026.webp
+  caption: "At the SMART Symposium on Decoding the Glycome in Dongguan, China."
+  alt: "Haoru Song in a black sweater pointing toward the blue and green SMART symposium backdrop."
