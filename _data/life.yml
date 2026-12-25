@@ -1,2 +1,4 @@
-# Replace [] with photo entries as shown in docs/writing.md.
-[]
+- date: "2026-12-25"
+  image: /images/life/chat-refinedtpp-christmas-2026.webp
+  caption: "Merry Christmas from Shanghai! A snow globe for the launch of Chat-RefinedTPP v1.0.0. Illustrated with ChatGPT."
+  alt: "A protein ribbon and a golden glycan inside a snow globe wearing a Santa hat, with the Shanghai skyline behind it."
