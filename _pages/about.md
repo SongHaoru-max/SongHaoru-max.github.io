@@ -8,11 +8,15 @@ redirect_from:
   - /about.html
 ---
 
+<div class="profile-intro" markdown="1">
+
 <h1 id="about-me">About me</h1>
 
 I’m **Haoru Song (宋昊儒)**, a Ph.D. candidate in analytical chemistry at [Fudan University](https://www.fudan.edu.cn/en/) in Shanghai, where I work with [Prof. Haojie Lu](https://chemistry.fudan.edu.cn/89/1f/c45942a690463/page.htm). I use thermal proteome profiling (TPP) to study how molecular interactions affect protein stability. I also develop software to analyze quantitative proteomics data.
 
-[hrsong23@m.fudan.edu.cn](mailto:hrsong23@m.fudan.edu.cn) · [songhaoru233@gmail.com](mailto:songhaoru233@gmail.com)
+[hrsong23@m.fudan.edu.cn](mailto:hrsong23@m.fudan.edu.cn)<span class="email-separator"> · </span>[songhaoru233@gmail.com](mailto:songhaoru233@gmail.com)
+
+</div>
 
 <div class="news-heading">
   <h1 id="-news">News</h1>

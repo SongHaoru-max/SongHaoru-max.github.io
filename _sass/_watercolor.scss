@@ -1,0 +1,101 @@
+// Both layers use the same canvas, so the glycan stays attached at every size.
+// The wash softens only the watercolor and preserves the SNFG symbol colors.
+.profile-intro::before,
+.journal-heading h1::after {
+  content: "";
+  display: block;
+  pointer-events: none;
+  background-image: url("../../images/biantennary-n-glycan.svg"),
+                    linear-gradient(rgba(white, .16), rgba(white, .16)),
+                    url("../../images/proteomics-watercolor.webp");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 100% auto;
+}
+
+.profile-intro {
+  display: flow-root;
+
+  &::before {
+    float: right;
+    width: 36%;
+    aspect-ratio: 2 / 1;
+    background-size: 200% auto;
+    background-position: 85% center;
+    mask-image: linear-gradient(to right, transparent, black 8%, black 89%, transparent),
+                linear-gradient(to bottom, transparent, black 7%, black 90%, transparent);
+    mask-composite: intersect;
+  }
+
+  h1, p { width: 63.4%; }
+
+  h1 {
+    margin-top: 0;
+    border-image: linear-gradient(to right, #d4e0ed, transparent) 1;
+  }
+
+  p:last-child { margin-bottom: 0; }
+
+  &::after {
+    content: "";
+    display: block;
+    clear: both;
+    height: 2.05rem;
+    background: url("../../images/spectrum-divider.svg") center / 100% 100% no-repeat;
+    mask-image: linear-gradient(to right, transparent, black 10%, black 87%, transparent);
+  }
+
+  & + .news-heading h1 { margin-top: .5em; }
+}
+
+.journal-heading h1 {
+  position: relative;
+  isolation: isolate;
+  display: flex;
+  align-items: center;
+  aspect-ratio: 4 / 1;
+  min-height: 7rem;
+  overflow: hidden;
+
+  &::after {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+  }
+}
+
+// Life uses the mountains and spectrum on the left of the same painting.
+.journal-heading--life h1::after {
+  background-image: url("../../images/proteomics-watercolor.webp");
+  background-size: 174% auto;
+  background-position: left 72%;
+}
+
+@media (max-width: 45em) {
+  .profile-intro {
+    &::before { width: 8.5rem; }
+    h1, p { width: auto; }
+    h1 { padding-top: .65em; min-height: 4.25rem; }
+    p { clear: both; }
+  }
+}
+
+@media (max-width: 30em) {
+  .profile-intro {
+    .email-separator { display: none; }
+    a[href^="mailto:"] { display: block; overflow-wrap: anywhere; }
+  }
+
+  .journal-heading h1 {
+    padding: 0 .55em;
+    &::after {
+      background-size: 28rem auto;
+      background-position: 60% center;
+    }
+  }
+
+  .journal-heading--life h1::after {
+    background-size: 200% auto;
+    background-position: left 72%;
+  }
+}
