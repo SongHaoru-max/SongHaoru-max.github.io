@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2172 724">
+  <title>Biantennary complex N-glycan with two terminal galactoses</title>
+  <desc>SNFG representation of Gal2GlcNAc4Man3. The reducing end is on the right.</desc>
+  <!-- Keep this viewBox aligned with the protein in proteomics-watercolor.webp. -->
+  <path d="M1395 299 L1337 282 1279 265 1221 248
+           M1221 248 L1161 183 1103 166 1045 149
+           M1221 248 L1161 279 1103 262 1045 245"
+        fill="none" stroke="#263849" stroke-width="5" stroke-linejoin="round"/>
+  <g stroke="#1a2a35" stroke-width="3.2">
+    <!-- GlcNAc -->
+    <g fill="#0072bc">
+      <rect x="1318" y="263" width="38" height="38"/>
+      <rect x="1260" y="246" width="38" height="38"/>
+      <rect x="1084" y="147" width="38" height="38"/>
+      <rect x="1084" y="243" width="38" height="38"/>
+    </g>
+    <!-- Man -->
+    <g fill="#00a651">
+      <circle cx="1221" cy="248" r="20"/>
+      <circle cx="1161" cy="183" r="20"/>
+      <circle cx="1161" cy="279" r="20"/>
+    </g>
+    <!-- Gal -->
+    <g fill="#ffd400">
+      <circle cx="1045" cy="149" r="20"/>
+      <circle cx="1045" cy="245" r="20"/>
+    </g>
+  </g>
+</svg>
